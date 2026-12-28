@@ -1,5 +1,7 @@
 # Automação de Planilha
 
+![Automação de Planilha](capa.webp)
+
 Script em Python que lê uma planilha de vendas bagunçada — CSV com separador `;`, datas em `dd/mm/aaaa` e preços com vírgula, do jeito que o Excel brasileiro exporta — e gera um relatório limpo e organizado em Excel.
 
 O projeto nasceu como exemplo do serviço de automação de planilhas que ofereço como freelancer: em vez de gastar horas copiando, colando e somando na mão, o cliente entrega a planilha do jeito que ela está e recebe o relatório pronto.
